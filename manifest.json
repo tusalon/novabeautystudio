@@ -1,0 +1,22 @@
+{
+  "name": "NOVA BEAUTY STUDIO",
+  "short_name": "NOVA",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/novabeautystudio/",
+  "scope": "/novabeautystudio/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/novabeautystudio/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/novabeautystudio/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
